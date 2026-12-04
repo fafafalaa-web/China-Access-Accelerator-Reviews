@@ -6,4 +6,6 @@
 
 - [海外玩星布谷地国服延迟高、卡顿掉线、进不去游戏?这份解决攻略请收好](starsand-island-cn-server-overseas-lag-login-guide.md)
 
+- [在国外听网易云音乐疯狂跳歌？别折腾手机了，换个思路立马丝滑](fix-netease-cloud-music-song-skipping-overseas.md)
+
 [返回文章总目录](../README.md)
