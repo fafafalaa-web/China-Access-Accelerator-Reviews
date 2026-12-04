@@ -8,4 +8,6 @@
 
 - [在国外听网易云音乐疯狂跳歌？别折腾手机了，换个思路立马丝滑](fix-netease-cloud-music-song-skipping-overseas.md)
 
+- [泡面都泡好了，国外腾讯视频却看不了？别再瞎折腾手机设置了](fix-tencent-video-not-playing-overseas.md)
+
 [返回文章总目录](../README.md)
