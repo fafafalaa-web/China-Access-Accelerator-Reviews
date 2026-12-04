@@ -10,4 +10,6 @@
 
 - [泡面都泡好了，国外腾讯视频却看不了？别再瞎折腾手机设置了](fix-tencent-video-not-playing-overseas.md)
 
+- [在国外和国内朋友连麦下金铲铲端游，怎么才能不变成“PPT模拟器”？](fix-golden-spatula-pc-lag-overseas.md)
+
 [返回文章总目录](../README.md)
