@@ -16,4 +16,6 @@
 
 - [海外看体育直播不顺怎么办？视频、音频和文字观赛组合方案](troubleshoot-sports-live-streaming-overseas.md)
 
+- [刚出国怎么低延迟打和平精英？顺便解决听歌追剧卡顿的实用思路](play-game-for-peace-low-latency-overseas-guide.md)
+
 [返回文章总目录](../README.md)
