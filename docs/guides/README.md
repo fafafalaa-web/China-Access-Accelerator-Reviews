@@ -12,4 +12,6 @@
 
 - [在国外和国内朋友连麦下金铲铲端游，怎么才能不变成“PPT模拟器”？](fix-golden-spatula-pc-lag-overseas.md)
 
+- [原神国服海外卡顿怎么排查？从登录、传送到联机分开处理](troubleshoot-genshin-impact-cn-server-lag-overseas.md)
+
 [返回文章总目录](../README.md)
