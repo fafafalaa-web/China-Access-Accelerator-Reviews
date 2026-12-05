@@ -14,4 +14,6 @@
 
 - [原神国服海外卡顿怎么排查？从登录、传送到联机分开处理](troubleshoot-genshin-impact-cn-server-lag-overseas.md)
 
+- [海外看体育直播不顺怎么办？视频、音频和文字观赛组合方案](troubleshoot-sports-live-streaming-overseas.md)
+
 [返回文章总目录](../README.md)
