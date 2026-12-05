@@ -18,4 +18,6 @@
 
 - [刚出国怎么低延迟打和平精英？顺便解决听歌追剧卡顿的实用思路](play-game-for-peace-low-latency-overseas-guide.md)
 
+- [换了海外音乐软件还是不习惯？聊聊在国外怎么顺畅听网易云音乐](listen-netease-cloud-music-overseas-smoothly.md)
+
 [返回文章总目录](../README.md)
