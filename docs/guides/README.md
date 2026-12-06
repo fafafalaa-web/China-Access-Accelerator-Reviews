@@ -22,4 +22,6 @@
 
 - [海外看WTT世乒联总决赛中文解说，回国加速器推荐怎么选？](watch-wtt-finals-chinese-commentary-overseas.md)
 
+- [原神国服在国外怎么玩？更新慢时这样安排下载和日常](play-genshin-cn-server-overseas-slow-update-guide.md)
+
 [返回文章总目录](../README.md)
