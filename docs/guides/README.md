@@ -28,4 +28,6 @@
 
 - [在国外打国服金铲铲端游，输给发牌员我认了，输给高延迟真忍不了](fix-high-ping-cn-golden-spatula-pc-overseas.md)
 
+- [魔兽世界党海外生存记:ping从280压到120,我折腾了大半年](reduce-ping-on-chinese-wow-servers-from-abroad.md)
+
 [返回文章总目录](../README.md)
