@@ -26,4 +26,6 @@
 
 - [海外看WTT世乒联总决赛中文解说，推荐什么回国加速器？先避开这3个误区](overseas-wtt-finals-chinese-commentary-accelerator.md)
 
+- [在国外打国服金铲铲端游，输给发牌员我认了，输给高延迟真忍不了](fix-high-ping-cn-golden-spatula-pc-overseas.md)
+
 [返回文章总目录](../README.md)
