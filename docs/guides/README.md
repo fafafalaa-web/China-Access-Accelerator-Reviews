@@ -20,4 +20,6 @@
 
 - [换了海外音乐软件还是不习惯？聊聊在国外怎么顺畅听网易云音乐](listen-netease-cloud-music-overseas-smoothly.md)
 
+- [海外看WTT世乒联总决赛中文解说，回国加速器推荐怎么选？](watch-wtt-finals-chinese-commentary-overseas.md)
+
 [返回文章总目录](../README.md)
