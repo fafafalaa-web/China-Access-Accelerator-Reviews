@@ -30,4 +30,6 @@
 
 - [魔兽世界党海外生存记:ping从280压到120,我折腾了大半年](reduce-ping-on-chinese-wow-servers-from-abroad.md)
 
+- [国内热剧刷屏，我在国外却连腾讯视频都打不开？真让人抓狂](how-to-watch-tencent-video-overseas-hicn.md)
+
 [返回文章总目录](../README.md)
