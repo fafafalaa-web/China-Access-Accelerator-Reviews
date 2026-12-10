@@ -34,4 +34,6 @@
 
 - [海外看世界羽联总决赛中文解说，3天免费试用怎么安排？](watch-bwf-world-tour-finals-chinese-commentary-overseas.md)
 
+- [汽水音乐在海外一打开就转圈？别瞎改设置了，试试这套网络优化方案](soda-music-overseas-playback-fix.md)
+
 [返回文章总目录](../README.md)
