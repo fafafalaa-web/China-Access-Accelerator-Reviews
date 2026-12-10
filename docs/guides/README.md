@@ -36,4 +36,6 @@
 
 - [汽水音乐在海外一打开就转圈？别瞎改设置了，试试这套网络优化方案](soda-music-overseas-playback-fix.md)
 
+- [海外看世界短池游泳锦标赛中文解说回国加速器推荐](watch-world-short-course-swimming-chinese-commentary-overseas.md)
+
 [返回文章总目录](../README.md)
