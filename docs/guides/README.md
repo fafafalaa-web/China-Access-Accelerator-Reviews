@@ -32,4 +32,6 @@
 
 - [国内热剧刷屏，我在国外却连腾讯视频都打不开？真让人抓狂](how-to-watch-tencent-video-overseas-hicn.md)
 
+- [海外看世界羽联总决赛中文解说，3天免费试用怎么安排？](watch-bwf-world-tour-finals-chinese-commentary-overseas.md)
+
 [返回文章总目录](../README.md)
