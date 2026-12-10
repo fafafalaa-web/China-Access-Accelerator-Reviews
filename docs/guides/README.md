@@ -38,4 +38,6 @@
 
 - [海外看世界短池游泳锦标赛中文解说回国加速器推荐](watch-world-short-course-swimming-chinese-commentary-overseas.md)
 
+- [海外看国际乒联混合团体世界杯中文解说回国加速器推荐](watch-ittf-mixed-team-world-cup-chinese-commentary-overseas.md)
+
 [返回文章总目录](../README.md)
