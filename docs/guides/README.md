@@ -48,4 +48,6 @@
 
 - [国外腾讯视频看不了怎么办？白天能看，晚上却一直缓冲怎么处理？](tencent-video-buffering-abroad-at-night.md)
 
+- [海外如何解除哔哩哔哩地区限制？从收藏夹里的视频打不开说起](unblock-bilibili-region-restriction-overseas-guide.md)
+
 [返回文章总目录](../README.md)
