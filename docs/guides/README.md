@@ -44,4 +44,6 @@
 
 - [海外玩王者荣耀延迟高怎么办？告别团战变“木桩”的实用降延迟指南](fix-honor-of-kings-high-ping-overseas-2.md)
 
+- [海外玩王者荣耀延迟高怎么办？不想放弃国服老号，这样降Ping才靠谱](reduce-ping-on-honor-of-kings-china-server-abroad.md)
+
 [返回文章总目录](../README.md)
