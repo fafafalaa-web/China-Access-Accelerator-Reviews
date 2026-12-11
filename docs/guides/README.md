@@ -50,4 +50,6 @@
 
 - [海外如何解除哔哩哔哩地区限制？从收藏夹里的视频打不开说起](unblock-bilibili-region-restriction-overseas-guide.md)
 
+- [海外玩王者荣耀延迟高怎么办？刚开局正常，玩几局后越来越卡怎么处理？](honor-of-kings-high-ping-after-several-matches-overseas.md)
+
 [返回文章总目录](../README.md)
