@@ -52,4 +52,6 @@
 
 - [海外玩王者荣耀延迟高怎么办？刚开局正常，玩几局后越来越卡怎么处理？](honor-of-kings-high-ping-after-several-matches-overseas.md)
 
+- [海外玩王者荣耀延迟高怎么办？临时约开黑，HiCN与其他加速器怎么选？](honor-of-kings-china-server-lag-from-abroad-guide.md)
+
 [返回文章总目录](../README.md)
