@@ -46,4 +46,6 @@
 
 - [海外玩王者荣耀延迟高怎么办？不想放弃国服老号，这样降Ping才靠谱](reduce-ping-on-honor-of-kings-china-server-abroad.md)
 
+- [国外腾讯视频看不了怎么办？白天能看，晚上却一直缓冲怎么处理？](tencent-video-buffering-abroad-at-night.md)
+
 [返回文章总目录](../README.md)
