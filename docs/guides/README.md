@@ -42,4 +42,6 @@
 
 - [海外看斯诺克英国锦标赛中文解说回国加速器推荐](watch-uk-snooker-championship-chinese-commentary-overseas.md)
 
+- [海外玩王者荣耀延迟高怎么办？告别团战变“木桩”的实用降延迟指南](fix-honor-of-kings-high-ping-overseas-2.md)
+
 [返回文章总目录](../README.md)
