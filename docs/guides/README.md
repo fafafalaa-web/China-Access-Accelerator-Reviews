@@ -54,4 +54,6 @@
 
 - [海外玩王者荣耀延迟高怎么办？临时约开黑，HiCN与其他加速器怎么选？](honor-of-kings-china-server-lag-from-abroad-guide.md)
 
+- [在国外打《王者荣耀》国服总掉链子？聊点实在的：怎么把延迟稳稳压下来](honor-of-kings-cn-stabilize-ping-overseas.md)
+
 [返回文章总目录](../README.md)
