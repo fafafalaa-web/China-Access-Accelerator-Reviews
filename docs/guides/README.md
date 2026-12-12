@@ -58,4 +58,6 @@
 
 - [出国后B站成了“半残”？别折腾偏方了，聊聊海外党怎么丝滑追番刷弹幕](watch-bilibili-smoothly-overseas-accelerator.md)
 
+- [海外看哔哩哔哩老提示地区看不了？留学生实测：这样优化网络追番才丝滑](bilibili-region-restriction-overseas-student-network-test.md)
+
 [返回文章总目录](../README.md)
