@@ -56,4 +56,6 @@
 
 - [在国外打《王者荣耀》国服总掉链子？聊点实在的：怎么把延迟稳稳压下来](honor-of-kings-cn-stabilize-ping-overseas.md)
 
+- [出国后B站成了“半残”？别折腾偏方了，聊聊海外党怎么丝滑追番刷弹幕](watch-bilibili-smoothly-overseas-accelerator.md)
+
 [返回文章总目录](../README.md)
