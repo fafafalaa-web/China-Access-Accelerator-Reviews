@@ -64,4 +64,6 @@
 
 - [在国外打《王者荣耀》只能被迫玩肉坦？聊聊怎么把延迟压下来，丝滑秀操作](reduce-honor-of-kings-lag-overseas.md)
 
+- [在国外用B站追动漫、蹲直播总转圈？聊聊海外党真正省心的网络优化法子](fix-bilibili-lag-region-lock-overseas.md)
+
 [返回文章总目录](../README.md)
