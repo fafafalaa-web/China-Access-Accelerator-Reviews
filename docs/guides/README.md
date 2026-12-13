@@ -60,4 +60,6 @@
 
 - [海外看哔哩哔哩老提示地区看不了？留学生实测：这样优化网络追番才丝滑](bilibili-region-restriction-overseas-student-network-test.md)
 
+- [首尔千兆光纤玩原神国服照样卡红？在韩留子实测四款回国加速器，终于压回30ms](korea-genshin-impact-cn-server-accelerator-test.md)
+
 [返回文章总目录](../README.md)
