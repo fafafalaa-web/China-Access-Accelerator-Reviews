@@ -62,4 +62,6 @@
 
 - [首尔千兆光纤玩原神国服照样卡红？在韩留子实测四款回国加速器，终于压回30ms](korea-genshin-impact-cn-server-accelerator-test.md)
 
+- [在国外打《王者荣耀》只能被迫玩肉坦？聊聊怎么把延迟压下来，丝滑秀操作](reduce-honor-of-kings-lag-overseas.md)
+
 [返回文章总目录](../README.md)
