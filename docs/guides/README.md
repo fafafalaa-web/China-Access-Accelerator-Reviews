@@ -66,4 +66,6 @@
 
 - [在国外用B站追动漫、蹲直播总转圈？聊聊海外党真正省心的网络优化法子](fix-bilibili-lag-region-lock-overseas.md)
 
+- [新加坡留子亲测：原神国服在国外怎么玩？四款主流回国加速器实测横评](play-genshin-cn-server-in-singapore-accelerator-review.md)
+
 [返回文章总目录](../README.md)
