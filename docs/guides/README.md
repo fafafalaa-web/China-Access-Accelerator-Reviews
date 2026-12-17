@@ -72,4 +72,6 @@
 
 - [海外华人、留学生玩国服《白银之城》卡顿掉线？这份回国加速指南请收好](overseas-silver-palace-cn-server-lag-fix.md)
 
+- [在美国玩国服白银之城太卡怎么办？北美党亲测好用的回国加速器推荐](us-play-silver-city-cn-server-accelerator.md)
+
 [返回文章总目录](../README.md)
