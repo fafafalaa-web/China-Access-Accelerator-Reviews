@@ -78,4 +78,6 @@
 
 - [在美国玩原神国服延迟高怎么办？跨洋告别红ping和切人卡顿，这篇攻略直接抄作业](us-genshin-impact-cn-server-high-ping-fix.md)
 
+- [美国玩国服王者荣耀延迟高怎么办？跨洋开黑告别460，这篇实测攻略请收好](us-honor-of-kings-cn-server-460ms-fix.md)
+
 [返回文章总目录](../README.md)
