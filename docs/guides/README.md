@@ -70,4 +70,6 @@
 
 - [在日本看腾讯视频提示无法播放？在日华人亲测好用的丝滑追剧指南](watch-tencent-video-in-japan-fix-playback-error.md)
 
+- [海外华人、留学生玩国服《白银之城》卡顿掉线？这份回国加速指南请收好](overseas-silver-palace-cn-server-lag-fix.md)
+
 [返回文章总目录](../README.md)
