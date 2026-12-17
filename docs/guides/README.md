@@ -74,4 +74,6 @@
 
 - [在美国玩国服白银之城太卡怎么办？北美党亲测好用的回国加速器推荐](us-play-silver-city-cn-server-accelerator.md)
 
+- [新加坡留学生玩国服游戏《白银之城》用什么回国加速器？](singapore-silver-palace-cn-server-accelerator.md)
+
 [返回文章总目录](../README.md)
