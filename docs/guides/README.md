@@ -76,4 +76,6 @@
 
 - [新加坡留学生玩国服游戏《白银之城》用什么回国加速器？](singapore-silver-palace-cn-server-accelerator.md)
 
+- [在美国玩原神国服延迟高怎么办？跨洋告别红ping和切人卡顿，这篇攻略直接抄作业](us-genshin-impact-cn-server-high-ping-fix.md)
+
 [返回文章总目录](../README.md)
