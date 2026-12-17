@@ -68,4 +68,6 @@
 
 - [新加坡留子亲测：原神国服在国外怎么玩？四款主流回国加速器实测横评](play-genshin-cn-server-in-singapore-accelerator-review.md)
 
+- [在日本看腾讯视频提示无法播放？在日华人亲测好用的丝滑追剧指南](watch-tencent-video-in-japan-fix-playback-error.md)
+
 [返回文章总目录](../README.md)
