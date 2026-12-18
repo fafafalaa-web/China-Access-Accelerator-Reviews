@@ -80,4 +80,6 @@
 
 - [美国玩国服王者荣耀延迟高怎么办？跨洋开黑告别460，这篇实测攻略请收好](us-honor-of-kings-cn-server-460ms-fix.md)
 
+- [在美国玩《流放之路：降临》国服总掉线暴毙？北美老玩家实测好用的回国加速器](play-poe2-cn-server-from-us-accelerator.md)
+
 [返回文章总目录](../README.md)
