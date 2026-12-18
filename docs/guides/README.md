@@ -84,4 +84,6 @@
 
 - [在美国玩《异人之下》国服手游延迟太高？北美党亲测丝滑搓招的加速方案](fix-yirenzhixia-high-ping-in-usa.md)
 
+- [东南亚留学生玩国服《白银之城》太卡怎么办？实测稳住低延迟的加速攻略](southeast-asia-play-silver-palace-cn-server-lag-fix.md)
+
 [返回文章总目录](../README.md)
