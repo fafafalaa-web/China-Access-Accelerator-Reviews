@@ -82,4 +82,6 @@
 
 - [在美国玩《流放之路：降临》国服总掉线暴毙？北美老玩家实测好用的回国加速器](play-poe2-cn-server-from-us-accelerator.md)
 
+- [在美国玩《异人之下》国服手游延迟太高？北美党亲测丝滑搓招的加速方案](fix-yirenzhixia-high-ping-in-usa.md)
+
 [返回文章总目录](../README.md)
