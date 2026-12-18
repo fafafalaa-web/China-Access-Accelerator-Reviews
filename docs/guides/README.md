@@ -88,4 +88,6 @@
 
 - [在美国打开哔哩哔哩提示无法观看？北美留学生亲测好用的丝滑追番方案](watch-bilibili-in-us-hicn-accelerator.md)
 
+- [在韩国玩原神国服延迟高怎么办？明明网速很快却总飘红，这篇攻略帮你稳住低延迟](fix-genshin-impact-cn-high-ping-in-korea.md)
+
 [返回文章总目录](../README.md)
