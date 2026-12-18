@@ -86,4 +86,6 @@
 
 - [东南亚留学生玩国服《白银之城》太卡怎么办？实测稳住低延迟的加速攻略](southeast-asia-play-silver-palace-cn-server-lag-fix.md)
 
+- [在美国打开哔哩哔哩提示无法观看？北美留学生亲测好用的丝滑追番方案](watch-bilibili-in-us-hicn-accelerator.md)
+
 [返回文章总目录](../README.md)
