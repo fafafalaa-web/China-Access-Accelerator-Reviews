@@ -92,4 +92,6 @@
 
 - [在新加坡用网易云音乐歌单大片变灰怎么办？坡县党亲测丝滑听歌攻略](fix-netease-cloud-music-grey-playlists-singapore.md)
 
+- [在日本玩《流放之路：降临》国服总跳ping暴毙？在日玩家亲测稳住低延迟的加速方案](japan-poe2-cn-server-high-ping-fix.md)
+
 [返回文章总目录](../README.md)
