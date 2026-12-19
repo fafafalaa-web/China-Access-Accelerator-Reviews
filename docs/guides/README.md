@@ -96,4 +96,6 @@
 
 - [韩国玩《异人之下》国服手游总掉帧卡顿？在韩党亲测好用的低延迟加速攻略](korea-yirenzhixia-cn-server-lag-fix.md)
 
+- [在澳洲玩国服《白银之城》太卡怎么办？土澳留学生亲测好用的回国加速器](australia-silver-palace-cn-server-lag-fix.md)
+
 [返回文章总目录](../README.md)
