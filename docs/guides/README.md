@@ -90,4 +90,6 @@
 
 - [在韩国玩原神国服延迟高怎么办？明明网速很快却总飘红，这篇攻略帮你稳住低延迟](fix-genshin-impact-cn-high-ping-in-korea.md)
 
+- [在新加坡用网易云音乐歌单大片变灰怎么办？坡县党亲测丝滑听歌攻略](fix-netease-cloud-music-grey-playlists-singapore.md)
+
 [返回文章总目录](../README.md)
