@@ -98,4 +98,6 @@
 
 - [在澳洲玩国服《白银之城》太卡怎么办？土澳留学生亲测好用的回国加速器](australia-silver-palace-cn-server-lag-fix.md)
 
+- [马来西亚看哔哩哔哩显示无法观看怎么办？别急着重装，几步搞定顺畅追番](fix-bilibili-unavailable-in-malaysia.md)
+
 [返回文章总目录](../README.md)
