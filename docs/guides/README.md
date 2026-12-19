@@ -94,4 +94,6 @@
 
 - [在日本玩《流放之路：降临》国服总跳ping暴毙？在日玩家亲测稳住低延迟的加速方案](japan-poe2-cn-server-high-ping-fix.md)
 
+- [韩国玩《异人之下》国服手游总掉帧卡顿？在韩党亲测好用的低延迟加速攻略](korea-yirenzhixia-cn-server-lag-fix.md)
+
 [返回文章总目录](../README.md)
