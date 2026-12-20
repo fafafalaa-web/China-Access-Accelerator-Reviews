@@ -3,7 +3,6 @@
 
 - 分类: 文章
 - 更新于: 2026-12-19
-- 站点: HiCN回国加速器 (https://jsq.hi.cn)
 
 ## 摘要
 
@@ -17,7 +16,7 @@
 
 结果点下“播放全部”，进度条直接一口气连跳五六首，切回去一看，满屏都是灰掉的歌名。好不容易有一首亮着的，点进去还要转半天圈圈。更让人无语的是，账号里明明还挂着黑胶 VIP，人在坡县却连日常听歌都成了奢望。
 
- ![](https://files.gethicn.com/upload/image/20261219/6b25f848d9bf6409399.png)
+ ![](../../assets/images/fix-netease-cloud-music-grey-playlists-singapore-2.png)
 
 ### 歌单变灰，真不是你手机或网速的问题
 
@@ -71,7 +70,3 @@ HiCN 对新加坡和东南亚方向的回国线路调校得很扎实。连上影
 
  
 
----
-
-全部文章: https://jsq.hi.cn/guides
-官网首页: https://jsq.hi.cn/
