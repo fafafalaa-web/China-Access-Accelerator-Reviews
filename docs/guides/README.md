@@ -2,6 +2,8 @@
 
 游戏、视频和音乐应用的设置与使用方法。
 
+- [新加坡听歌网易云歌单大片变灰？坡县党亲测好用的解决思路](fix-netease-cloud-music-grey-playlists-singapore-2.md)
+
 - [海外玩弧光猎人国服延迟高、丢包掉线怎么办?留学生亲测能用的回国加速器推荐](arc-raiders-cn-server-overseas-lag-packet-loss-guide.md)
 
 - [海外玩星布谷地国服延迟高、卡顿掉线、进不去游戏?这份解决攻略请收好](starsand-island-cn-server-overseas-lag-login-guide.md)
