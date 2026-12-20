@@ -2,6 +2,8 @@
 
 游戏、视频和音乐应用的设置与使用方法。
 
+- [新加坡玩国服《魔兽世界》卡蓝条、打团掉线？坡县老玩家亲测好用的加速方案](singapore-wow-cn-server-lag-fix-accelerator.md)
+
 - [新加坡听歌网易云歌单大片变灰？坡县党亲测好用的解决思路](fix-netease-cloud-music-grey-playlists-singapore-2.md)
 
 - [海外玩弧光猎人国服延迟高、丢包掉线怎么办?留学生亲测能用的回国加速器推荐](arc-raiders-cn-server-overseas-lag-packet-loss-guide.md)
