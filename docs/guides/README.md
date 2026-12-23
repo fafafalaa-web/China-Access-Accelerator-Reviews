@@ -2,6 +2,8 @@
 
 游戏、视频和音乐应用的设置与使用方法。
 
+- [欧洲听网易云音乐歌单变灰听不了？在欧党亲测好用的丝滑听歌方案](fix-netease-cloud-music-grey-playlists-in-europe.md)
+
 - [新加坡玩国服《魔兽世界》卡蓝条、打团掉线？坡县老玩家亲测好用的加速方案](singapore-wow-cn-server-lag-fix-accelerator.md)
 
 - [新加坡听歌网易云歌单大片变灰？坡县党亲测好用的解决思路](fix-netease-cloud-music-grey-playlists-singapore-2.md)
