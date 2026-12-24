@@ -2,6 +2,8 @@
 
 游戏、视频和音乐应用的设置与使用方法。
 
+- [美国留学生玩《王者荣耀》延迟飙红怎么办？北美留学党亲测稳妥的上分方案](us-student-honor-of-kings-cn-server-lag-fix.md)
+
 - [法国看腾讯视频提示地区限制怎么办？留法党亲测丝滑追剧方案](fix-tencent-video-region-restriction-in-france.md)
 
 - [韩国玩《王者荣耀》国服总跳460？在韩党亲测稳住低延迟的上分攻略](korea-honor-of-kings-cn-server-460ms-fix.md)
