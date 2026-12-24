@@ -2,6 +2,8 @@
 
 游戏、视频和音乐应用的设置与使用方法。
 
+- [法国看腾讯视频提示地区限制怎么办？留法党亲测丝滑追剧方案](fix-tencent-video-region-restriction-in-france.md)
+
 - [韩国玩《王者荣耀》国服总跳460？在韩党亲测稳住低延迟的上分攻略](korea-honor-of-kings-cn-server-460ms-fix.md)
 
 - [欧洲听网易云音乐歌单变灰听不了？在欧党亲测好用的丝滑听歌方案](fix-netease-cloud-music-grey-playlists-in-europe.md)
