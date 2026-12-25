@@ -2,6 +2,8 @@
 
 游戏、视频和音乐应用的设置与使用方法。
 
+- [新加坡留学生看NBA圣诞大战中文解说看不了？这样解决稳看高清全场](watch-nba-christmas-games-chinese-commentary-singapore.md)
+
 - [海外登YY语音总掉线、变“电音”？3步搞定跨国开黑丝滑连麦](fix-yy-voice-lag-disconnections-overseas.md)
 
 - [美国留学生玩《王者荣耀》延迟飙红怎么办？北美留学党亲测稳妥的上分方案](us-student-honor-of-kings-cn-server-lag-fix.md)
