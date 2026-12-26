@@ -10,4 +10,6 @@
 
 - [海外玩家怎么用YY语音不卡顿？2026实测四款热门回国加速器横向对比](overseas-yy-voice-lag-china-accelerator-comparison.md)
 
+- [海外玩《和平精英》国服选哪款低延迟加速器？2026实测四款热门工具横向对比](best-accelerator-for-peacekeeper-elite-overseas.md)
+
 [返回文章总目录](../README.md)
