@@ -2,6 +2,8 @@
 
 游戏、视频和音乐应用的设置与使用方法。
 
+- [海外华人留学生看NBA圣诞大战中文解说卡顿？这份回国加速器推荐让你稳看全场](watch-nba-christmas-games-chinese-commentary-overseas.md)
+
 - [美国留学生看NBA圣诞大战中文解说太卡？这份回国加速器推荐让你寒假爽看](us-students-watch-nba-christmas-games-chinese-commentary.md)
 
 - [新加坡留学生看NBA圣诞大战中文解说看不了？这样解决稳看高清全场](watch-nba-christmas-games-chinese-commentary-singapore.md)
