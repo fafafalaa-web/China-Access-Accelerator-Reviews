@@ -14,4 +14,6 @@
 
 - [新加坡留学生如何解除哔哩哔哩地区限制？2026实测四款热门回国加速器对比](singapore-unblock-bilibili-vpn-comparison-2026.md)
 
+- [国外腾讯视频看不了怎么办？东京留学党的回国加速器清单（含横向对比）](watch-tencent-video-abroad-japan-accelerator-list.md)
+
 [返回文章总目录](../README.md)
