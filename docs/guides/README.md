@@ -2,6 +2,8 @@
 
 游戏、视频和音乐应用的设置与使用方法。
 
+- [日本留学生怎么解决网易云音乐地区限制？别只盯着能不能播放](netease-cloud-music-region-restriction-japan-students.md)
+
 - [美国留学生玩和平精英国服,ping 一直 180ms+?在 USC 南加大宿舍折腾一学期才搞明白](us-usc-peacekeeper-elite-cn-server-ping-guide.md)
 
 - [海外华人留学生看NBA圣诞大战中文解说卡顿？这份回国加速器推荐让你稳看全场](watch-nba-christmas-games-chinese-commentary-overseas.md)
