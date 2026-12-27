@@ -16,4 +16,6 @@
 
 - [国外腾讯视频看不了怎么办？东京留学党的回国加速器清单（含横向对比）](watch-tencent-video-abroad-japan-accelerator-list.md)
 
+- [在美国刷哔哩哔哩卡成PPT、番剧播不了？实测4款回国加速器的真实感受](watch-bilibili-in-us-accelerator-review.md)
+
 [返回文章总目录](../README.md)
