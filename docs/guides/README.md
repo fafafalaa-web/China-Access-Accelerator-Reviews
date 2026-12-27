@@ -2,6 +2,8 @@
 
 游戏、视频和音乐应用的设置与使用方法。
 
+- [海外看哔哩哔哩（B站）番剧播不了、高清狂转圈？流畅访问B站的实用方案](how-to-watch-bilibili-smoothly-overseas.md)
+
 - [在新加坡玩和平精英延迟跳红、对枪慢半拍？在坡玩家的实测优化经验](singapore-peacekeeper-elite-cn-server-lag-fix.md)
 
 - [日本留学生怎么解决网易云音乐地区限制？别只盯着能不能播放](netease-cloud-music-region-restriction-japan-students.md)
