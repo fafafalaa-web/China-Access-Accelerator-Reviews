@@ -2,6 +2,8 @@
 
 游戏、视频和音乐应用的设置与使用方法。
 
+- [在新加坡玩和平精英延迟跳红、对枪慢半拍？在坡玩家的实测优化经验](singapore-peacekeeper-elite-cn-server-lag-fix.md)
+
 - [日本留学生怎么解决网易云音乐地区限制？别只盯着能不能播放](netease-cloud-music-region-restriction-japan-students.md)
 
 - [美国留学生玩和平精英国服,ping 一直 180ms+?在 USC 南加大宿舍折腾一学期才搞明白](us-usc-peacekeeper-elite-cn-server-ping-guide.md)
