@@ -2,6 +2,8 @@
 
 游戏、视频和音乐应用的设置与使用方法。
 
+- [在韩国刷哔哩哔哩（B站）番剧播不了、高清狂转圈？留学生的真实解决经验](watch-bilibili-in-korea-playback-buffering-fix.md)
+
 - [在日本玩和平精英延迟高、晚高峰狂卡顿？在日玩家的实测解决经验](fix-peacekeeper-elite-high-ping-in-japan.md)
 
 - [美国留学生怎么解除网易云音乐地区限制？从回国加速器选择聊清楚](unblock-netease-cloud-music-us-students.md)
