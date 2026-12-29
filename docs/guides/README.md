@@ -2,6 +2,8 @@
 
 游戏、视频和音乐应用的设置与使用方法。
 
+- [在日本玩和平精英延迟高、晚高峰狂卡顿？在日玩家的实测解决经验](fix-peacekeeper-elite-high-ping-in-japan.md)
+
 - [美国留学生怎么解除网易云音乐地区限制？从回国加速器选择聊清楚](unblock-netease-cloud-music-us-students.md)
 
 - [日本留学生玩和平精英国服,ping 一直 130ms+?在东京早稻田宿舍折腾 4 个月才搞明白](japan-play-peacekeeper-elite-cn-high-ping-fix.md)
