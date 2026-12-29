@@ -18,4 +18,6 @@
 
 - [在美国刷哔哩哔哩卡成PPT、番剧播不了？实测4款回国加速器的真实感受](watch-bilibili-in-us-accelerator-review.md)
 
+- [美国留学生回国加速器横评:HiCN、UU、六号、迅游这些我用下来到底谁不踩雷](us-students-return-accelerator-comparison.md)
+
 [返回文章总目录](../README.md)
