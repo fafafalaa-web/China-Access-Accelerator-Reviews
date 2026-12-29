@@ -22,4 +22,6 @@
 
 - [六款回国加速器自费横评：影音专线 vs 通用加速器，谁更适合追剧？](six-return-accelerators-streaming-vs-general-comparison.md)
 
+- [国外腾讯视频看不了怎么办？留美四年换过五款回国加速器，我摊开说给你听](us-students-tencent-video-five-accelerators-comparison.md)
+
 [返回文章总目录](../README.md)
