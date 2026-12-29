@@ -20,4 +20,6 @@
 
 - [美国留学生回国加速器横评:HiCN、UU、六号、迅游这些我用下来到底谁不踩雷](us-students-return-accelerator-comparison.md)
 
+- [六款回国加速器自费横评：影音专线 vs 通用加速器，谁更适合追剧？](six-return-accelerators-streaming-vs-general-comparison.md)
+
 [返回文章总目录](../README.md)
